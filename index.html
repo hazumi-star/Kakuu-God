@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Yuji+Boku&display=swap" rel="stylesheet">   
+
+    <title>神社</title>
+    <style>
+html {
+ scroll-behavior: smooth;
+}
+
+/*タイトルの下*/
+h2 {
+  writing-mode: vertical-rl;
+  text-align: right;
+  margin-left: 90%;
+  font-size: 40px;
+  font-family: "Yuji Boku", serif;
+}
+
+.ni {
+ writing-mode: vertical-rl;
+  margin-left: 70%;
+  margin-right: 0;
+ margin-top: -200px;
+  font-size: 15px;
+  
+}
+
+/*画像　神社*/
+.Kyomu {
+ position: relative;
+ display: inline-block;
+ margin-left: 0;
+ margin-right: auto;
+ margin-top: -350px;
+ width: 800px;
+ height: 500px;
+ 
+}
+
+.Kyomu img {
+ width: 500px;
+ height: 300px;
+ object-fit: cover;
+ box-shadow: 0 0 10px black;
+ 
+}
+
+/*お知らせ*/
+.news {
+ display: grid;
+ grid-template-columns: repeat(2, 1fr);
+  justify-content: center;
+ text-align: center;
+ font-family: "Shippori Mincho", serif;
+ gap: 20px;
+}
+
+.news img {
+ width: 350px;
+ height: auto;
+ box-shadow: 0 0 10px black;
+ align-items: center;
+ object-fit: contain;
+}
+
+/*施設案内*/
+ p.namae {
+   font-size: 30px;
+ text-align: left;
+ cursor: pointer;
+  font-family: "Shippori Mincho", serif;
+
+  
+}
+
+
+
+/*タイトル*/
+h1 {
+ text-align: center;
+ font-size: 60px;
+  writing-mode: vertical-rl;
+  margin-left: auto;
+  margin-right: auto;
+ letter-spacing: 10px;
+ font-family: "Yuji Boku", serif;
+
+  position: absolute;
+  top: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  color: white;
+}
+
+ h3 {
+ text-align: center;
+ font-size:50px;
+ margin-top: -150px;
+ font-family: "Yuji Boku",serif;
+}
+
+ h4 {
+text-align: center;
+ font-size:50px;
+ margin-top: 10px;
+ font-family: "Yuji Boku",serif;
+}
+
+h5 {
+ text-align: center;
+ font-size: 50px;
+}
+
+
+/* 画像スライドショー */
+.MeinImg {
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+}
+
+/* スライド画像 */
+.MeinImg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/*行事*/
+.Event {
+ width: 500px;
+ padding: 25px;
+ border: 1px solid white;
+  text-align: center;
+    position: relative;
+    margin: 30px auto;
+ box-shadow: 0 0 10px black;
+}
+
+.Gyouzi {
+ font-family: "Yuji Boku", serif;
+    font-size: 50px;
+    letter-spacing: 5px;
+    border-bottom: 1px;
+    padding-bottom: 12px;
+ 
+}
+
+
+.EventDay {
+  font-size: 15px;
+    margin-top: 15px;
+  font-family: "Shippori Mincho", serif;
+}
+
+
+ button {
+   background-color: white;
+   border: none;
+   font-size: 30px;
+    border-radius: 8px;
+   cursor: pointer;
+   box-shadow: 0 0 10px black;
+   font-family: "Yuji Boku",serif;
+
+    display: block;
+    margin: auto;
+        }
+
+ .Button {
+ text-align: center;
+}
+
+.container {
+  background-color: white;
+  max-width: 400px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 15px;
+        }
+
+button:hover {
+ background-color: white;
+        }
+
+#result {
+   font-size: 35px;
+   font-weight: bold;
+   text-align: center;
+   margin-top: 25px;
+  font-family: "Yuji Boku", serif;
+        }
+
+#message {
+  font-size: 20px;
+  margin-top: 10px;
+  text-align: center;
+  font-family: "Shippori Mincho", serif;
+        }
+
+    </style>
+</head>
+<body>
+
+ <h1>虚神神社</h1>
+ 
+
+<!--一番上の画像のやつ-->
+<div class="MeinImg">
+    <img id="slideImage" src="太陽あ.png">
+</div>
+
+
+<h2 class="setumei">虚神神社とは</h2>
+ <div class="ni">
+ <p>約三兆五千五百年以前より鎮座する古社で、<br>「虚神さん」と呼ばれ親しまれております。<br>
+　主催神の虚光天尊（ここうのみこと）は<br>あらゆる存在・現象・物質　全てを無に還す<br>神様として信仰されており、境内には数多くの<br>神様をお祀りしております。<br>
+　全宇宙に一社鎮座する虚海神社、虚神信仰<br>神社の総本社です。</p>
+ </div>
+
+
+<div class="Kyomu">
+<img src="虚無.png">
+<p class="sita2"></p>
+</div>
+
+
+<h3>お知らせ</h3>
+
+<div class="news">
+
+
+<div>
+ <img src="勾玉.png">
+ <p>32267551223</p>
+ <p>虚玉の展示</p>
+ </div>
+
+<div>
+<img src="温泉.png">
+ <p>32267551225</p> 
+ <p>温泉リニューアル</p>
+</div>
+
+<div>
+ <img src="雪だるま.png">
+ <p>32267551222</p>
+<p>虚神神社限定スイーツ!!</p>
+  </div>
+
+<div>
+<img src="鳥居.png">
+ <p>32267551220</p>
+ <p>鳥居リニューアル!!</p>
+    </div>
+
+  </div>
+</div>
+
+<h4>施設案内</h4>
+<p class="namae">
+虚神神社 鳥居
+</p>
+
+<p>本殿の鳥居です。虚神様の領域に踏み入れる最初の入口でございます。</p>
+
+<div class="news">
+<img src="鳥居.png">
+
+</div>
+
+
+<p class="namae">
+虚神神社 本殿
+</p>
+<p>本殿ございます。虚神様の一部を祀っております。どうか虚神様のご加護があらんことを</p>
+<div class="news">
+<img src="虚無.png">
+
+
+
+</div>
+
+
+<p class="namae">
+虚神神社 神器
+</p>
+
+<p>虚神様のエネルギーが込められた勾玉でございます。全てを無にしてくれましょう</p>
+
+<div class="news">
+<img src="勾玉.png">
+
+</div>
+
+
+<p class="namae">
+虚神神社 時計
+</p>
+
+<p>全ての時間を管理する時計でございます。虚神様ですら触れることは許されません。</p>
+
+<div class="news">
+<img src="時計.png">
+
+</div>
+
+
+<h5>神事・行事</h5>
+<div class="Event">
+ <div class="Gyouzi">大祓い</div>
+ <div class="EventDay">地球日12月31日 0:00 ~ 地球日1月7日 0:00 </div>
+</div>
+
+ 
+
+
+
+ <script>
+
+//一番上の画像のやつ
+// 表示する画像を用意する
+let images = [
+    "太陽あ.png",
+    "ブラックホール.png",
+   "太陽.png",
+   "タワー.png",
+   "鳥居.png",
+   "時計.png"
+];
+
+// 現在表示している画像の番号
+let currentIndex = 0;
+
+// 画像を切り替える
+function changeImage() {
+
+    // 次の画像の番号にする
+    currentIndex++;
+
+    // 最後の画像まで表示したら最初に戻す
+    if (currentIndex >= images.length) {
+        currentIndex = 0;
+    }
+
+    // HTMLの画像を切り替える
+    document.getElementById("slideImage").src = images[currentIndex];
+}
+
+// 3秒ごとに画像を切り替える
+setInterval(changeImage, 3000);
+
+document.getElementById("slideImage").onerror = function() {
+    console.log("画像の読み込みに失敗: " + this.src);
+};
+
+
+//おみくじ
+ function drawFortune() {
+            const fortunes = [
+                { result: "虚神吉", message: "全てが虚無に包まれ、静寂となるだろう" },
+                { result: "大吉", message: "限りなく面白くない平凡な日" },
+                { result: "中吉", message: "貴様はまだここに来るべきではなかった" },
+                { result: "吉", message: "凡人め！" },
+                { result: "超神光", message: "虚無の終焉が訪れた" }
+            ];
+
+            const randomIndex = Math.floor(Math.random() * fortunes.length);
+
+            const selected = fortunes[randomIndex];
+
+            document.getElementById("result").textContent = selected.result;
+            document.getElementById("message").textContent = selected.message;
+        }
+
+    </script>
+
+  <div class="container">
+
+<div class="Button">
+ <button onclick="drawFortune()">おみくじを引く</button>
+ </div>
+        <div id="result"></div>
+        <div id="message"></div>
+ </div>
+
+
+</body>
+</html>
